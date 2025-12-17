@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Earbuds",
+    "price": 1999,
+    "image": "/image1.jpg",
+    "description": "High-quality Bluetooth earbuds"
+  },
+  {
+    "id": 2,
+    "name": "Apple Watch",
+    "price": 4999,
+    "image": "/image2.jpg",
+    "description": "Heart rate monitor & fitness tracking"
+  },
+  {
+    "id": 3,
+    "name": "laptop backpack",
+    "price": 4999,
+    "image": "/image4.jpg",
+    "description": "Heart rate monitor & fitness tracking"
+  },
+  {
+    "id": 4,
+    "name": "Speaker",
+    "price": 1200,
+    "image": "/image5.jpg",
+    "description": "Compact and powerful ultrabook."
+  },
+  {
+    "id": 5,
+    "name": "Smart Watch",
+    "price": 234545,
+    "image": "/image8.jpg",
+    "description": "Heart rate monitor & fitness tracking"
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 4500,
+    "image": "image3.jpg",
+    "description": "smooth and responsive gaming mouse"
+  },
+  {
+    "id": 7,
+    "name": "product-7",
+    "price": 4599,
+    "image": "image7.jpg",
+    "description": "e fgg"
+  }
+]
